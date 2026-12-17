@@ -1,0 +1,25 @@
+{
+  "name": "qa-detection/php-8-3-38-platform-pin",
+  "description": "Probe: PHP 8.3.38 runtime pin via require.php and config.platform",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": "~8.3.38",
+    "ext-json": "*",
+    "ext-mbstring": "*",
+    "monolog/monolog": "^3.5"
+  },
+  "require-dev": {
+    "ext-ctype": "*",
+    "mockery/mockery": "^1.6"
+  },
+  "config": {
+    "platform": {
+      "php": "8.3.38",
+      "ext-ctype": "8.3.38",
+      "ext-json": "8.3.38",
+      "ext-mbstring": "8.3.38",
+      "lib-pcre": "10.42"
+    }
+  }
+}
