@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "pm": "composer",
+  "pm_version_tested": "2.6",
+  "source_file": "/opt/qa-detection-agents/output/_call-f5fb0be0e053/composer/php-8-3-38-platform-pin-20261217-220419/composer.json",
+  "generated_at": "2026-12-17T22:04:19Z",
+  "root": {
+    "name": "qa-detection/php-8-3-38-platform-pin",
+    "version": "0.0.0",
+    "dependencies": [
+      "monolog/monolog",
+      "mockery/mockery"
+    ]
+  },
+  "packages": {
+    "monolog/monolog": {
+      "version": "3.5.0",
+      "source": "registry",
+      "source_detail": {
+        "distType": "zip",
+        "shasum": "",
+        "reference": "c915e2634718dbc8a4a15c61b0e62e7a44e14448",
+        "url": "https://api.github.com/repos/Seldaek/monolog/zipball/c915e2634718dbc8a4a15c61b0e62e7a44e14448",
+        "provide": {
+          "psr/log-implementation": "3.0.0"
+        }
+      },
+      "group": "main",
+      "python_versions": ">=8.1",
+      "dependencies": [
+        "psr/log"
+      ],
+      "extras_activating_this": [],
+      "marker": null
+    },
+    "psr/log": {
+      "version": "3.0.0",
+      "source": "registry",
+      "source_detail": {
+        "distType": "zip",
+        "shasum": "",
+        "reference": "fe5ea303b0887d5caefd3d431c3e61ad47037001",
+        "url": "https://api.github.com/repos/php-fig/log/zipball/fe5ea303b0887d5caefd3d431c3e61ad47037001"
+      },
+      "group": "main",
+      "python_versions": ">=8.0.0",
+      "dependencies": [],
+      "extras_activating_this": [],
+      "marker": null
+    },
+    "mockery/mockery": {
+      "version": "1.6.7",
+      "source": "registry",
+      "source_detail": {
+        "distType": "zip",
+        "shasum": "",
+        "reference": "0cc058854b3195ba21dc6b1f7b1f60f4ef3a9c06",
+        "url": "https://api.github.com/repos/mockery/mockery/zipball/0cc058854b3195ba21dc6b1f7b1f60f4ef3a9c06"
+      },
+      "group": "dev",
+      "python_versions": ">=7.3",
+      "dependencies": [
+        "hamcrest/hamcrest-php"
+      ],
+      "extras_activating_this": [],
+      "marker": null
+    },
+    "hamcrest/hamcrest-php": {
+      "version": "v2.0.1",
+      "source": "registry",
+      "source_detail": {
+        "distType": "zip",
+        "shasum": "",
+        "reference": "f8b1c0173b22fa6ec77a81fe63e5b01eba7e6487",
+        "url": "https://api.github.com/repos/hamcrest/hamcrest-php/zipball/f8b1c0173b22fa6ec77a81fe63e5b01eba7e6487",
+        "replace": {
+          "cordoval/hamcrest-php": "*",
+          "davedevelopment/hamcrest-php": "*",
+          "kodova/hamcrest-php": "*"
+        }
+      },
+      "group": "dev",
+      "python_versions": "^5.3|^7.0|^8.0",
+      "dependencies": [],
+      "extras_activating_this": [],
+      "marker": null
+    }
+  },
+  "warnings": [
+    "Platform packages (php, ext-*, lib-*) are intentionally absent from packages{}; they are recorded only in project_metadata.",
+    "Platform pins recorded in composer.lock only (not tree nodes): platform {php ~8.3.38, ext-json *, ext-mbstring *}; platform-dev {ext-ctype *}; platform-overrides {php 8.3.38, ext-ctype 8.3.38, ext-json 8.3.38, ext-mbstring 8.3.38, lib-pcre 10.42}; lib-pcre >=7.0 is required by mockery/mockery.",
+    "Dev nodes (mockery/mockery, hamcrest/hamcrest-php) appear only when php.includeDevDependencies=true; Mend default is false, so a default scan is expected to emit only monolog/monolog and psr/log.",
+    "UA resolver builds children from each lock package's require AND require-dev (when dev included). monolog/monolog's lock require-dev names (phpunit/phpunit, etc.) are NOT in composer.lock and must not become tree nodes.",
+    "python_versions holds the package's own php constraint (schema field reused for the language/runtime constraint).",
+    "Source reference SHAs and release timestamps were authored from memory without registry access; verify against Packagist before treating them as authoritative."
+  ],
+  "project_metadata": {
+    "groups": [
+      "main",
+      "dev"
+    ]
+  }
+}
